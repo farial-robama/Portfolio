@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-bg: #0a0e27;
+  --secondary-bg: #141b3d;
+  --card-bg: #1a2347;
+  --purple: #8b5cf6;
+  --purple-light: #a78bfa;
+}
+
+/* small helpers from the original design */
+.gradient-text {
+  background: linear-gradient(135deg,var(--purple-light),var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.pulse { animation: pulse 3s ease-in-out infinite }
+@keyframes pulse { 0%,100%{transform:scale(1)}50%{transform:scale(1.1)} }
+
+.float { animation: float 3s ease-in-out infinite }
+@keyframes float { 0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)} }
+
+.card-bg { background-color: var(--card-bg) }
