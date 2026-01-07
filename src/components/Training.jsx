@@ -90,10 +90,10 @@ export default function Training() {
       icon: Code2,
       title: "EDGE Training on Frontend Development",
       duration: "Nov 2024 – Jan 2025",
-      organization: "React.js Specialization",
+      organization: "EDGE Project – ICT Division (React.js Specialization)",
       description: "Intensive frontend development program focusing on React.js ecosystem. Gained expertise in building scalable component architectures, managing application state, and creating responsive user interfaces with performance optimization.",
       skills: ["React.js", "State Management", "REST APIs", "Responsive Design", "Performance Optimization"],
-      status: null
+      status: "Completed"
     }
   ]
 

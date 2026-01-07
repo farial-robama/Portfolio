@@ -140,7 +140,7 @@ export default function Contact() {
               <div className="mt-6 pt-6 border-t border-slate-700/30">
                 <div className="flex items-center gap-3 text-slate-400">
                   <MapPin className="w-4 h-4 text-purple-400" />
-                  <span className="text-sm">Based in Dhaka, Bangladesh</span>
+                  <span className="text-sm">Based in Chattogram, Bangladesh</span>
                 </div>
               </div>
             </div>
