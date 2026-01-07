@@ -5,7 +5,7 @@
 
 **A modern, responsive portfolio showcasing my skills in Frontend Development, Full-Stack Web Development, and AI/ML**
 
-[Live Demo](https://my-portfolio-e66bd7.netlify.app/) · [Report Bug](https://github.com/farial-robama/portfolio/issues) · [Request Feature](https://github.com/farial-robama/portfolio/issues)
+[Live Demo](https://my-portfolio-e66bd7.netlify.app/) 
 
 </div>
 
